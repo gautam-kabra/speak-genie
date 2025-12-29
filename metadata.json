@@ -1,0 +1,5 @@
+{
+  "name": "Speak Genie",
+  "description": "A responsive educational application featuring a dashboard, audio story player, and custom quiz creator with strict design fidelity.",
+  "requestFramePermissions": []
+}
